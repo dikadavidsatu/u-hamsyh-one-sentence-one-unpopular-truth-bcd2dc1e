@@ -1,0 +1,1 @@
+{"description":"One Sentence, One Unpopular Truth — a make.fun entry that writes a single brutally honest sentence to /output/entry.txt.","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
